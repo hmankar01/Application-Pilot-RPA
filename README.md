@@ -141,5 +141,5 @@ This tool is for educational purposes and personal use only. Always comply with 
 
 ---
 
-*Built with 💻 by [Harsh Mankar](https://github.com/hmankar01)*
+*Built with 💻 by [Harsh Mankar](https://www.linkedin.com/in/hmankar01/)*
 ```
