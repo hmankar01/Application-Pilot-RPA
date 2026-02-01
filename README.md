@@ -1,5 +1,4 @@
-```markdown
-# 🚀 Application Pilot RPA
+# Application Pilot RPA
 
 > **Automated job application assistant powered by Python, Playwright, and Groq LLM**
 
@@ -16,11 +15,17 @@ Application Pilot is an intelligent bot that streamlines your job search by auto
 
 ## 🔄 Workflow
 
-```
-URL → Platform Detection → JD Analysis → H1B Check → Resume Matching → Form Filling → Submission
-```
+```mermaid
+graph LR
+    A[URL] --> B[Platform Detection]
+    B --> C[JD Analysis]
+    C --> D[H1B Check]
+    D --> E[Resume Matching]
+    E --> F[Form Filling]
+    F --> G[Submission]
 
-## 🤖 The Vision: Apply While AFK
+```
+## The Vision: Apply While AFK
 
 The ultimate goal of Application Pilot is complete automation through Telegram integration:
 
@@ -30,7 +35,7 @@ The ultimate goal of Application Pilot is complete automation through Telegram i
 
 *No more sitting at your desk for hours submitting applications!*
 
-## 🛠️ Setup
+## Setup
 
 ### Prerequisites
 - Python 3.8+
@@ -69,7 +74,7 @@ The ultimate goal of Application Pilot is complete automation through Telegram i
    python main.py
    ```
 
-## 🎯 Supported Platforms
+## Supported Platforms
 
 | Platform | Status | Implementation |
 |----------|--------|----------------|
@@ -78,7 +83,7 @@ The ultimate goal of Application Pilot is complete automation through Telegram i
 | Workday | 🔜 Coming Soon | Requires login workflow and complex form handling |
 | Others | 📋 Planned | See "Contributing" to help add more platforms |
 
-## 🧠 AI Intelligence
+## AI Intelligence
 
 The application uses Groq LLM at two critical decision points:
 
@@ -87,7 +92,7 @@ The application uses Groq LLM at two critical decision points:
 
 All other processes use deterministic rules for maximum speed and reliability.
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Application-Pilot-RPA/
@@ -109,7 +114,7 @@ Application-Pilot-RPA/
     └── logger.py         # Enhanced logging utilities
 ```
 
-## 🔧 Extending Functionality
+## Extending Functionality
 
 ### Adding a New Platform
 
@@ -118,11 +123,11 @@ Application-Pilot-RPA/
 3. Implement platform-specific form filling logic
 4. Add a route in `main.py` to connect detection to your new agent
 
-## 📜 License
+## License
 
 [MIT License](LICENSE)
 
-## 🙏 Contributing
+## Contributing
 
 Contributions are welcome! Areas that need help:
 - Additional platform support (Workday, LinkedIn Easy Apply, etc.)
@@ -130,7 +135,7 @@ Contributions are welcome! Areas that need help:
 - Improved resume parsing and matching
 - UI/UX for configuration
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This tool is for educational purposes and personal use only. Always comply with terms of service for job platforms and respect rate limits.
 
