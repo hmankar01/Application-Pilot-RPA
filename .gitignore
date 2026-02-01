@@ -1,0 +1,17 @@
+# CRITICAL - never commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Resume PDFs are local only, don't commit to git
+# (uncomment if you want to track them)
+# resumes/*.pdf

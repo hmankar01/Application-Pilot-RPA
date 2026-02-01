@@ -1,0 +1,215 @@
+{
+    "personal": {
+        "first_name": "Harsh",
+        "last_name": "Mankar",
+        "full_name": "Harsh Mankar",
+        "email": "harshrajendramankar@gmail.com",
+        "phone": "+1-973-704-9839",
+        "city": "Newark",
+        "state": "NJ",
+        "zip": "07103",
+        "country": "USA",
+        "location_line": "Newark, NJ, USA 07103",
+        "github": "github.com/hmankar01",
+        "linkedin": "linkedin.com/in/hmankar01",
+        "authorization_note": "Requires H1B sponsorship"
+    },
+
+    "education": [
+        {
+            "school": "New Jersey Institute of Technology",
+            "short": "NJIT",
+            "degree": "Master of Science in Information Systems",
+            "field": "Information Systems",
+            "location": "Newark, NJ, USA",
+            "start": "September 2023",
+            "end": "May 2025",
+            "gpa": "3.30",
+            "courses": [
+                "Web Systems Development",
+                "User Experience Design",
+                "Information System Principles",
+                "Enterprise Database Management",
+                "System Analysis and Design",
+                "Business Process Innovation",
+                "Data Mining",
+                "Machine Learning",
+                "Data Analytics for Info System",
+                "Web Mining"
+            ]
+        },
+        {
+            "school": "Yeshwantrao Chavan College of Engineering",
+            "short": "YCCE",
+            "degree": "Bachelor of Engineering in Computer Science",
+            "field": "Computer Science",
+            "location": "Nagpur, MH, India",
+            "start": "August 2019",
+            "end": "June 2023"
+        }
+    ],
+
+    "experience": [
+        {
+            "title": "Backend Engineer",
+            "company": "Zenzie Corp",
+            "location": "NJ, USA",
+            "start": "November 2025",
+            "end": "Present",
+            "bullets": [
+                "Architected scalable Go microservices using Firebase, leveraging Cursor AI to accelerate development and generate automated test cases for Stability AI feature integrations that reduced content delivery latency by 14%",
+                "Designed secure cloud infrastructure on AWS (EC2, S3) with Docker, utilizing Redis caching to support high-volume data processing, ensuring 99.9% system availability for the social wellness platform",
+                "Led user interface development for internal analytics dashboard using React.js and Node.js to visualize Google Analytics KPIs for stakeholders"
+            ],
+            "keywords": ["Go", "microservices", "Firebase", "AWS", "Docker", "Redis", "React.js", "Node.js", "CI/CD", "Stability AI"]
+        },
+        {
+            "title": "AI Engineer",
+            "company": "Lorelei Molinari Home of Mental Health Info & Support Groups",
+            "location": "PA, USA",
+            "start": "September 2025",
+            "end": "November 2025",
+            "bullets": [
+                "Built RAG AI Agent application using Azure OpenAI to process unstructured user queries, retrieving precise emergency contact data across global regions to improve crisis response accuracy and critical operational efficiency",
+                "Integrated RESTful APIs (Twilio, SendGrid) to drive process automation for real-time alerting, leveraging Azure cloud infrastructure to ensure 99.9% high availability for all critical communication systems",
+                "Implemented data cleaning pipelines in Python to validate 10,000+ interaction records, visualizing actionable insights on dashboards"
+            ],
+            "keywords": ["RAG", "Azure OpenAI", "LangChain", "FAISS", "Python", "Twilio", "SendGrid", "RESTful APIs", "MLOps", "Docker"]
+        },
+        {
+            "title": "Machine Learning Engineer",
+            "company": "Bliinc Innovations",
+            "location": "Nagpur, MH, India",
+            "start": "June 2022",
+            "end": "July 2023",
+            "bullets": [
+                "Engineered hybrid recommendation system using Python, performing sentiment analysis on 50,000+ reviews and visualizing results via Streamlit dashboards to support critical decision-making for product stakeholders",
+                "Executed A/B testing and predictive modeling on 100,000+ transactional records, implementing rigorous feature engineering to handle edge cases and improve customer targeting accuracy by 10%",
+                "Streamlined data pipelines using Docker and CI/CD on AWS, ensuring data governance and scalability for 3+ production models"
+            ],
+            "keywords": ["Python", "recommendation systems", "sentiment analysis", "A/B testing", "Docker", "AWS", "scikit-learn", "NLP", "PyTorch"]
+        },
+        {
+            "title": "Data Analyst",
+            "company": "Persistent Systems",
+            "location": "Nagpur, MH, India",
+            "start": "February 2023",
+            "end": "April 2023",
+            "bullets": [
+                "Analyzed 30,000+ travel records using Python and SQL, performing data cleaning, transformation, and feature engineering to build predictive budget recommendation system supporting data-driven financial planning",
+                "Designed interactive Power BI dashboards with 12+ DAX measures to visualize cost trends and KPIs, presenting insights to business stakeholders for strategic decision-making and forecasting"
+            ],
+            "keywords": ["Python", "SQL", "Power BI", "DAX", "data cleaning", "feature engineering", "predictive modeling"]
+        },
+        {
+            "title": "Operations & Strategy Analyst",
+            "company": "Mankar Finance",
+            "location": "Nagpur, MH, India",
+            "start": "January 2022",
+            "end": "December 2022",
+            "bullets": [
+                "Collaborated with stakeholders to orchestrate cross-functional workflows, optimizing critical business applications and lead processing cycle times to support firmwide objectives and operational efficiency",
+                "Designed centralized Excel data models utilizing Macros to drive process automation for risk filtering and email alerts, reducing manual data cleansing workloads by 80% for back-office teams",
+                "Leveraged Unit Economics and variance analysis to support critical decision-making, optimizing strategy and lowering CAC by 20%"
+            ],
+            "keywords": ["Excel", "VBA", "Macros", "operations", "strategy", "data analysis", "process automation", "stakeholder management"]
+        }
+    ],
+
+    "projects": [
+        {
+            "name": "GridLLM: Agentic AI System for California Electricity Market Operations",
+            "date": "May 2025",
+            "bullets": [
+                "Designed LangGraph-based multi-agent orchestration system with specialized agents for price analysis, incident response, and anomaly detection, implementing Model Context Protocol (MCP) for consistent context management and state synchronization across agents",
+                "Fine-tuned foundation model LLaMA 3.2-3B via Domain-Adaptive Pre-Training on 400 electricity PDFs (32MB text corpus) plus instruction tuning on 2k CAISO market samples using QLoRA, optimized for Kaggle T4 GPU deployment with transformer architecture",
+                "Built association rule mining pipeline on 2+ years of time-series LMP and load data, discovering pricing patterns and integrating discovered rules into agentic reasoning workflows, validated using LLM-as-judge evaluation for response quality"
+            ],
+            "keywords": ["LangGraph", "multi-agent", "LLaMA", "fine-tuning", "QLoRA", "MCP", "agentic AI", "time-series", "domain adaptation"]
+        },
+        {
+            "name": "Crypto Market Return Time-Series Forecasting (DRW Kaggle Competition)",
+            "date": "May 2025",
+            "achievement": "Top 20% Global Rank",
+            "bullets": [
+                "Engineered 896+ market microstructure and statistical features from a high-frequency crypto dataset (525k+ rows), building an alpha generation model using LightGBM",
+                "Developed a deep learning Conv1D/MLP neural network in Python (PyTorch) with custom Pearson loss, implementing a rigorous time-series backtesting framework to validate strategy stability",
+                "Performed comprehensive quantitative analysis and feature engineering, visualizing volatility patterns to optimize signal-to-noise ratio and achieve 0.75 Pearson correlation"
+            ],
+            "keywords": ["LightGBM", "PyTorch", "time-series", "feature engineering", "deep learning", "quantitative finance", "backtesting"]
+        },
+        {
+            "name": "Credit Card Fraud Detection System",
+            "date": "May 2025",
+            "bullets": [
+                "Engineered big data pipeline processing 780,000+ transactions using Python and SQL, performing rigorous data cleaning to handle class imbalance and edge cases for critical credit risk detection",
+                "Developed production-grade XGBoost models achieving 94% recall through effective time-series splitting, implementing systematic testing to ensure robust performance across complex boundary conditions in financial data",
+                "Implemented comprehensive evaluation framework analyzing 15+ metrics, visualizing data-driven insights to support stakeholder decision-making regarding fraud risks"
+            ],
+            "keywords": ["XGBoost", "fraud detection", "class imbalance", "Python", "SQL", "big data", "financial ML"]
+        },
+        {
+            "name": "Nutri-Insights Dashboard for Restaurant Analytics",
+            "date": "September 2024",
+            "bullets": [
+                "Developed interactive Power BI dashboard analyzing 90 restaurants and 33,000+ dishes across 20+ nutritional metrics, implementing KPI monitoring and DAX-based data transformations to enable stakeholder-driven insights for restaurant performance optimization",
+                "Crafted data visualizations with 8+ interactive filters reducing meal analysis time by 10% and delivering actionable insights through statistical trend analysis covering 12-month period"
+            ],
+            "keywords": ["Power BI", "DAX", "dashboard", "data visualization", "KPI", "analytics"]
+        }
+    ],
+
+    "skills": {
+        "languages": ["Python", "SQL (PostgreSQL, MySQL)", "Go", "R", "JavaScript", "React.js", "Node.js", "HTML/CSS"],
+        "ai_ml": ["LangChain", "LangGraph", "LlamaIndex", "RAG Pipelines", "Fine-tuning (QLoRA)", "Prompt Engineering", "LLM Inference", "Multi-Agent Systems", "MCP", "Conversational AI", "Scikit-learn", "PyTorch", "TensorFlow", "Hugging Face Transformers", "Reinforcement Learning", "NLP"],
+        "cloud_devops": ["AWS (EC2, S3, Lambda, SageMaker)", "Azure (OpenAI, AI Search, Data Factory, AutoML)", "GCP (Vertex AI)", "Docker", "Kubernetes", "Git", "CI/CD", "Linux/Bash"],
+        "data": ["Pandas", "NumPy", "Power BI", "Tableau", "ETL Pipelines", "Snowflake", "Vector Databases (FAISS, ChromaDB)", "Redis", "Feature Engineering", "A/B Testing"],
+        "other": ["FastAPI", "Flask", "SQLAlchemy", "Streamlit", "Excel VBA/Macros", "Postman"]
+    },
+
+    "certifications": [
+        {
+            "name": "Microsoft Azure Certified: DP-100 - Azure Data Scientist Associate",
+            "issued": "June 2025"
+        }
+    ],
+
+    "resumes": {
+        "AI": {
+            "filename": "Harsh_Mankar_AI.pdf",
+            "target_roles": ["AI Engineer", "Machine Learning Engineer", "ML Engineer", "AI Developer"],
+            "focus": "AI/ML engineering with RAG, agentic systems, cloud ML infrastructure. Highlights GridLLM multi-agent project and Lorelei RAG system.",
+            "keywords": ["AI", "ML", "machine learning", "artificial intelligence", "RAG", "LLM", "agentic", "deep learning", "neural network", "NLP", "computer vision"]
+        },
+        "AI_ENGINEER": {
+            "filename": "HARSH_MANKAR_AIENGINEER_FIN.pdf",
+            "target_roles": ["AI Engineer", "Senior AI Engineer", "Applied AI Engineer", "Generative AI Engineer"],
+            "focus": "Specialist AI Engineer resume. Deepest coverage of LLM fine-tuning, MLOps, RAG architecture, and production AI systems. Best for pure AI Engineer roles.",
+            "keywords": ["AI engineer", "generative AI", "LLM", "fine-tuning", "MLOps", "RAG", "LangChain", "production AI", "foundation models", "prompt engineering"]
+        },
+        "DATA_SCIENCE": {
+            "filename": "Harsh_Mankar_cryptoc.pdf",
+            "target_roles": ["Data Scientist", "Quantitative Analyst", "Research Scientist", "Analytics Engineer"],
+            "focus": "Data science and quantitative analysis. Highlights crypto forecasting (Top 20% Kaggle), statistical modeling, and ML pipelines.",
+            "keywords": ["data science", "data scientist", "quantitative", "quant", "analytics", "statistics", "forecasting", "prediction", "research", "modeling"]
+        },
+        "SWE": {
+            "filename": "Harsh_Mankar_SWE.pdf",
+            "target_roles": ["Software Engineer", "Backend Engineer", "Full Stack Engineer", "Senior Software Engineer"],
+            "focus": "Software engineering with microservices, APIs, cloud deployment. Emphasizes system design, Docker, AWS, and production code.",
+            "keywords": ["software engineer", "backend", "full stack", "SWE", "developer", "microservices", "API", "system design", "engineering"]
+        },
+        "ANALYST": {
+            "filename": "Harsh_Mankar_Analyst.pdf",
+            "target_roles": ["Business Analyst", "Data Analyst", "Financial Analyst", "Strategy Analyst"],
+            "focus": "Analyst track with operations, strategy, and data analysis. Highlights fraud detection, Excel automation, and stakeholder-facing work.",
+            "keywords": ["analyst", "business analyst", "data analyst", "financial analyst", "strategy", "operations", "reporting", "Excel", "BI", "consulting"]
+        },
+        "OPERATIONS": {
+            "filename": "Harsh_Mankar_Operations.pdf",
+            "target_roles": ["Operations Analyst", "Data Analyst", "Business Intelligence Analyst", "BI Developer"],
+            "focus": "Operations and BI focused. Strongest on Power BI dashboarding, ETL, process optimization, and stakeholder presentations.",
+            "keywords": ["operations", "BI", "business intelligence", "Power BI", "dashboard", "ETL", "data analyst", "process optimization", "reporting"]
+        }
+    }
+}
