@@ -1,87 +1,140 @@
-# Job Application Agent
+```markdown
+# 🚀 Application Pilot RPA
 
-An automated job application tool that detects the job board, checks H1B sponsorship, matches your best resume, and fills + submits the application form.
+> **Automated job application assistant powered by Python, Playwright, and Groq LLM**
 
-## How It Works
+Application Pilot is an intelligent bot that streamlines your job search by automating the tedious parts of job applications while matching your best qualifications to each opportunity.
 
-```
-You paste URL  →  Detect platform  →  Scrape JD  →  H1B check  →  Match resume  →  Confirm  →  Fill & Submit
-```
+## ✨ Key Features
 
-## Setup
+- **Platform Detection** - Automatically identifies job board platforms from URLs
+- **H1B Sponsorship Check** - Scans job descriptions for visa sponsorship indicators
+- **Resume Matching** - Uses LLM to select your most relevant resume for each position
+- **Custom Essay Generation** - Creates tailored responses to open-ended questions
+- **Form Automation** - Fills and submits applications with minimal intervention
+- **Telegram Integration** (Coming Soon) - Apply to jobs while away from your keyboard
 
-**1. Install dependencies:**
-```bash
-pip install -r requirements.txt
-playwright install chromium
-```
-
-**2. Create your `.env` file** (copy from `.env.example`):
-```bash
-cp .env.example .env
-```
-Edit `.env` and fill in:
-- `GROQ_API_KEY` — your Groq API key
-- `EMAIL` — your login email for job boards
-- `PASSWORD` — your password
-
-**3. Put your resume PDFs in the `resumes/` folder:**
-```
-resumes/
-├── Harsh_Mankar_AI.pdf
-├── HARSH_MANKAR_AIENGINEER_FIN.pdf
-├── Harsh_Mankar_cryptoc.pdf
-├── Harsh_Mankar_SWE.pdf
-├── Harsh_Mankar_Analyst.pdf
-└── Harsh_Mankar_Operations.pdf
-```
-
-**4. Run:**
-```bash
-python main.py
-```
-
-## Supported Platforms
-
-| Platform   | Status     | How it works                          |
-|------------|------------|---------------------------------------|
-| Greenhouse | ✓ Ready    | Static IDs (#first_name, #email)      |
-| Lever      | ✓ Ready    | Name attributes ([name="email"])      |
-| Workday    | Coming soon| Needs login + complex form handling   |
-
-## File Structure
+## 🔄 Workflow
 
 ```
-Job_Agent/
-├── main.py              # Entry point — run this
-├── config.py            # Loads .env secrets + constants
-├── portfolio.json       # All your data (single source of truth)
-├── requirements.txt     # Python dependencies
-├── .env                 # YOUR SECRETS (never commit this)
-├── .env.example         # Template for .env
-├── resumes/             # Your resume PDFs go here
-├── core/                # Brain modules (no browser here)
-│   ├── detector.py      # URL → platform detection
-│   ├── jd_scraper.py    # Pulls JD text from the page
-│   ├── h1b_filter.py    # Sponsorship keyword scanner
-│   ✓── resume_matcher.py  # LLM picks best resume
-│   └── essay_generator.py # LLM writes custom answers
-├── agents/              # Browser automation specialists
-│   ├── base_agent.py    # Shared: browser, login, upload, submit
-│   ├── greenhouse.py    # Greenhouse form filler
-│   └── lever.py         # Lever form filler
+URL → Platform Detection → JD Analysis → H1B Check → Resume Matching → Form Filling → Submission
+```
+
+## 🤖 The Vision: Apply While AFK
+
+The ultimate goal of Application Pilot is complete automation through Telegram integration:
+
+1. Send a job URL to the Telegram bot while at the gym, in class, or anywhere
+2. The bot handles everything: analyzing, matching, filling, submitting
+3. Receive confirmation and application summary when complete
+
+*No more sitting at your desk for hours submitting applications!*
+
+## 🛠️ Setup
+
+### Prerequisites
+- Python 3.8+
+- Groq API key
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/hmankar01/Application-Pilot-RPA.git
+   cd Application-Pilot-RPA
+   ```
+
+2. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   playwright install chromium
+   ```
+
+3. **Configure environment variables**
+   ```bash
+   cp .env.example .env
+   ```
+   Edit `.env` with your credentials:
+   ```
+   GROQ_API_KEY=your_groq_api_key
+   EMAIL=your_job_board_email
+   PASSWORD=your_job_board_password
+   ```
+
+4. **Add your resumes**
+   Place your different resume PDFs in the `resumes/` directory. Having multiple specialized resumes improves matching.
+
+5. **Launch the application**
+   ```bash
+   python main.py
+   ```
+
+## 🎯 Supported Platforms
+
+| Platform | Status | Implementation |
+|----------|--------|----------------|
+| Greenhouse | ✅ Ready | Form identification via static element IDs |
+| Lever | ✅ Ready | Form identification via name attributes |
+| Workday | 🔜 Coming Soon | Requires login workflow and complex form handling |
+| Others | 📋 Planned | See "Contributing" to help add more platforms |
+
+## 🧠 AI Intelligence
+
+The application uses Groq LLM at two critical decision points:
+
+1. **Resume Selection** - Analyzes the job description to select your most relevant resume
+2. **Custom Responses** - Generates tailored answers for free-text questions based on your background
+
+All other processes use deterministic rules for maximum speed and reliability.
+
+## 📂 Project Structure
+
+```
+Application-Pilot-RPA/
+├── main.py               # Entry point
+├── config.py             # Configuration and environment loading
+├── portfolio.json        # Your profile data (single source of truth)
+├── resumes/              # Directory for your resume PDFs
+├── core/                 # Analysis modules (non-browser)
+│   ├── detector.py       # Platform detection logic
+│   ├── jd_scraper.py     # Job description extraction
+│   ├── h1b_filter.py     # Visa sponsorship analyzer
+│   ├── resume_matcher.py # LLM-powered resume selection
+│   └── essay_generator.py # Custom response generation
+├── agents/               # Browser automation modules
+│   ├── base_agent.py     # Shared browser logic
+│   ├── greenhouse.py     # Greenhouse-specific implementation
+│   └── lever.py          # Lever-specific implementation
 └── utils/
-    └── logger.py        # Colored terminal logging
+    └── logger.py         # Enhanced logging utilities
 ```
 
-## Where the LLM is used
+## 🔧 Extending Functionality
 
-Only 2 places (everything else is rule-based and fast):
-1. **resume_matcher.py** — picks which of your resumes best fits the JD
-2. **essay_generator.py** — writes custom answers for open-ended form fields
+### Adding a New Platform
 
-## Adding a New Platform
+1. Update `core/detector.py` to recognize URL patterns for the new platform
+2. Create a new agent class in `agents/your_platform.py` that inherits from `BaseAgent`
+3. Implement platform-specific form filling logic
+4. Add a route in `main.py` to connect detection to your new agent
 
-1. Add URL patterns to `core/detector.py` → `PLATFORMS` dict
-2. Create `agents/your_platform.py` inheriting from `BaseAgent`
-3. Add a route in `main.py` → `route_to_agent()`
+## 📜 License
+
+[MIT License](LICENSE)
+
+## 🙏 Contributing
+
+Contributions are welcome! Areas that need help:
+- Additional platform support (Workday, LinkedIn Easy Apply, etc.)
+- Telegram bot integration
+- Improved resume parsing and matching
+- UI/UX for configuration
+
+## ⚠️ Disclaimer
+
+This tool is for educational purposes and personal use only. Always comply with terms of service for job platforms and respect rate limits.
+
+---
+
+*Built with 💻 by [Harsh Mankar](https://github.com/hmankar01)*
+```
